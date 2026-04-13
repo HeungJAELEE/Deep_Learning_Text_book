@@ -54,7 +54,7 @@ RNN과 LSTM은 자연어 처리(NLP)와 시계열 분석의 황금기를 이끌�
 1.  **시계열 피처 생성 및 Lag 데이터**: 과거의 수치를 현재의 입력으로 사용하는 윈도잉 작업이 중요합니다.
     - 👉 **관련 가이드**: [01_06. 시계열 피처 생성 및 Lag 데이터](../../01_Data_Preprocessing/01_06_%EC%8B%9C%EA%B3%84%EC%97%B4_%ED%94%BC%EC%B2%98_%EC%83%9D%EC%84%B1_%EB%B0%8F_Lag_%EB%8D%B0%EC%9D%B4%ED%84%B0.md)
 2.  **고급 텍스트 전처리 (토크나이징)**: 텍스트를 인공지능이 이해할 수 있는 숫자 시퀀스로 변환해야 합니다.
-    - 👉 **관련 가이드**: [02_01. 고급 텍스트 전처리 토크나이징](../../01_Data_Preprocessing/02_01_%EA%B3%A0%EA%B8%89_%ED%85%8D%EC%8A%A4%ED%8A%B8_%EC%A0%84%EC%B2%98%EB%A6%AC_%ED%86%A0%ED%81%AC%EB%82%98%EC%9D%B4%EC%A7%95.md)
+    - 👉 **관련 가이드**: [02_01. 고급 텍스트 전처리 토크나이징](../../01_Data_Preprocessing/03_Natural_Language_Processing/02_01_%EA%B3%A0%EA%B8%89_%ED%85%8D%EC%8A%A4%ED%8A%B8_%EC%A0%84%EC%B2%98%EB%A6%AC_%ED%86%A0%ED%81%AC%EB%82%98%EC%9D%B4%EC%A7%95.md)
 3.  **트러블 슈팅 가이드**: 시계열 데이터의 차원 혼동 및 상태 초기화 오류 해결법.
     - 👉 **관련 가이드**: [T03. RNN/LSTM 트러블 슈팅 가이드](../Troubleshooting_Guides/T03_RNN_LSTM_Troubleshooting_Guide.md)
 

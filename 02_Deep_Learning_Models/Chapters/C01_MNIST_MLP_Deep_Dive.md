@@ -40,13 +40,13 @@ MLP는 입력층, 은닉층, 출력층이 '모두 연결된(Fully Connected)' �
 
 ## 4. 동작 절차 (Step-by-Step Procedure)
 
-1.  **데이터 입력 및 직렬화**: 2D 이미지를 1D 벡터로 변환합니다.
-2.  **순전파 (Forward)**:
+1. **데이터 입력 및 직렬화**: 2D 이미지를 1D 벡터로 변환합니다.
+2. **순전파 (Forward)**:
     - 784개 신호가 첫 번째 은닉층 가중치와 곱해져 새로운 특징으로 압축됩니다.
     - ReLU를 통해 의미 있는 신호만 거릅니다.
-3.  **오차 계산 (Loss)**: 실제 정답과 내 예측의 차이를 **Cross-Entropy**로 측정합니다.
-4.  **역전파 (Backprop)**: 오차를 뒤로 전달하며 각 가중치($W$)가 오차에 얼마나 기여했는지(미분) 계산합니다.
-5.  **가중치 업데이트**: Optimizer(Adam, SGD 등)를 사용하여 정답에 가까워지도록 가중치를 수정합니다.
+3. **오차 계산 (Loss)**: 실제 정답과 내 예측의 차이를 **Cross-Entropy**로 측정합니다.
+4. **역전파 (Backprop)**: 오차를 뒤로 전달하며 각 가중치($W$)가 오차에 얼마나 기여했는지(미분) 계산합니다.
+5. **가중치 업데이트**: Optimizer(Adam, SGD 등)를 사용하여 정답에 가까워지도록 가중치를 수정합니다.
 
 ---
 
@@ -54,11 +54,11 @@ MLP는 입력층, 은닉층, 출력층이 '모두 연결된(Fully Connected)' �
 
 MLP는 입력 데이터의 스케일에 매우 민감합니다.
 
-1.  **데이터 정규화 (Min-Max)**: $0 \sim 255$인 픽셀 값을 $0 \sim 1$로 변환해야 경사 하강법이 안정됩니다.
+1. **데이터 정규화 (Min-Max)**: $0 \sim 255$인 픽셀 값을 $0 \sim 1$로 변환해야 경사 하강법이 안정됩니다.
     - 👉 **관련 가이드**: [V7_02. 정형 데이터 고도화 스케일링](../../01_Data_Preprocessing/V7_02_%EC%A0%95%ED%98%95_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EA%B3%A0%EB%8F%84%ED%99%94_%EC%8A%A4%EC%BC%80%EC%9D%BC%EB%A7%81.md)
-2.  **형태 변환 (Flatten)**: 2D 구조를 1D로 바꾸는 텐서 연산이 필요합니다.
-    - 👉 **관련 가이드**: [01_07. Tensor변환 및 데이터로드 최적화](../../01_Data_Preprocessing/01_07_Tensor%EB%B3%80%ED%99%98_%EB%B0%8F_%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C%EB%93%9C_%EC%B5%9C%EC%A0%81%ED%99%94.md)
-3.  **트러블 슈팅 가이드**: MLP 차원 불일치 및 기울기 소실 해결법.
+2. **형태 변환 (Flatten)**: 2D 구조를 1D로 바꾸는 텐서 연산이 필요합니다.
+    - 👉 **관련 가이드**: [01_07. Tensor변환 및 데이터로드 최적화](../../01_Data_Preprocessing/06_Engineering_MLOps/01_07_Tensor%EB%B3%80%ED%99%98_%EB%B0%8F_%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C%EB%93%9C_%EC%B5%9C%EC%A0%81%ED%99%94.md)
+3. **트러블 슈팅 가이드**: MLP 차원 불일치 및 기울기 소실 해결법.
     - 👉 **관련 가이드**: [T01. MLP 트러블 슈팅 가이드](../Troubleshooting_Guides/T01_MLP_Troubleshooting_Guide.md)
 
 ---
@@ -68,9 +68,9 @@ MLP는 입력 데이터의 스케일에 매우 민감합니다.
 MLP는 기초적인 모델이지만, PyTorch와 TensorFlow에서의 구현 디테일은 차이가 있습니다.
 
 - **프레임워크 선택**: 연구용 직관적 코드가 필요하면 PyTorch를, 안정적인 배포가 필요하면 TensorFlow(Keras)를 추천합니다.
-    - 👉 **[H01. Framework Comparison Guide](../Guides/H01_Framework_Comparison_Guide.md)**
+  - 👉 **[H01. Framework Comparison Guide](../Guides/H01_Framework_Comparison_Guide.md)**
 - **백본과의 연계**: 현대 딥러닝에서 MLP는 거대 모델(Backbone)의 마지막 분류층(Head)으로 쓰입니다.
-    - 👉 **[H02. Backbone Model Loading Guide](../Guides/H02_Backbone_Model_Loading_Guide.md)**
+  - 👉 **[H02. Backbone Model Loading Guide](../Guides/H02_Backbone_Model_Loading_Guide.md)**
 
 ---
 
@@ -79,14 +79,15 @@ MLP는 기초적인 모델이지만, PyTorch와 TensorFlow에서의 구현 디�
 - **[Case 1] 고객 이탈 예측**: 고객의 이용 시간, 결제 금액 등의 수치 데이터를 입력받아 '이탈/유지'를 이진 분류합니다.
 - **[Case 2] 제조 공정 수율 예측**: 센서 수치(온도, 압력 등)를 입력해 최종 완제품의 양품 여부를 판단합니다.
 - **[Input/Output 형태]**:
-    - **In**: `[나이, 가입기간, 평균결제액]`
-    - **Out**: `0.85` (확률값 0~1)
+  - **In**: `[나이, 가입기간, 평균결제액]`
+  - **Out**: `0.85` (확률값 0~1)
 
 ---
 
 ## 5. 의사 코드 및 흐름도 (Code & Flowchart)
 
 ### 💻 의사 코드 (Pseudo-code)
+
 ```python
 # MLP 기초 구조 (PyTorch)
 class SimpleMLP(nn.Module):
@@ -103,6 +104,7 @@ class SimpleMLP(nn.Module):
 ```
 
 ### 🎨 알고리즘 흐름도 (Flowchart)
+
 ```mermaid
 graph TD
     In[28x28 Image] --> Flat[Flatten: 784 Vector]
@@ -118,8 +120,10 @@ graph TD
 ---
 
 ### 🌱 [왕왕초보를 위한 30초 요약]
+
 "784개의 작은 점들이 각자 '나는 이 숫자인 것 같아요!'라고 외칠 때, 그들의 목소리를 가중치($W$)로 조율하여 가장 큰 소리를 내는 숫자를 정답으로 고르는 **다수결 투표 시스템**과 같습니다."
 
 ---
+
 - **[다음 장으로: CNN (C02)](C02_CNN_Deep_Dive.md)**
 - **[메인 인덱스로 가기](../Deep_Learning_Models_Overview.md)**

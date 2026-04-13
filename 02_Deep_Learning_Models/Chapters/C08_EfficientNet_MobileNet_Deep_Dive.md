@@ -52,7 +52,7 @@
 1.  **SHAP을 활용한 중요도 시각화**: 경량 모델이 어떤 피처를 보고 판단했는지 분석하여 모델을 더욱 다듬을 수 있습니다.
     - 👉 **관련 가이드**: [01_17. SHAP을 활용한 센서 중요도 시각화](../../01_Data_Preprocessing/01_17_SHAP%EC%9D%84_%ED%99%9C%EC%9A%A9%ED%95%9C_%EC%B4%88%EA%B8%B0_%EC%8B%9C%EA%B0%81%ED%99%94.md)
 2.  **GPU 병목 탐지 및 최적화**: 효율적인 모델인 만큼, 데이터 로딩 속도가 모델 연산 속도를 못 따라가는 현상을 사전에 방지해야 합니다.
-    - 👉 **관련 가이드**: [03_01. GPU 병목 탐지 및 DataLoader 최적화](../../01_Data_Preprocessing/03_01_GPU_%EB%B3%91%EB%AA%A9_%ED%83%90%EC%A7%80_%EB%B0%8F_DataLoader_%EC%B5%9C%EC%A0%81%ED%99%94.md)
+    - 👉 **관련 가이드**: [03_01. GPU 병목 탐지 및 DataLoader 최적화](../../01_Data_Preprocessing/06_Engineering_MLOps/03_01_GPU_%EB%B3%91%EB%AA%A9_%ED%83%90%EC%A7%80_%EB%B0%8F_DataLoader_%EC%B5%9C%EC%A0%81%ED%99%94.md)
 
 ---
 

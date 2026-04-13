@@ -57,7 +57,7 @@
 2.  **생체 신호 등 실시간 데이터**: 실시간 센서 데이터를 RL 수준의 상태 정보로 변환합니다.
     - 👉 **가이드**: [V2_04. 생체 신호 전처리 및 특징 추출](../../01_Data_Preprocessing/V2_04_%EC%83%9D%EC%B2%B4_%EC%8B%A0%ED%98%B8_%EC%A0%84%EC%B2%98%EB%A6%AC_%EB%B0%8F_%ED%8A%B9%EC%A7%95_%EC%B6%94%EC%B6%9C.md)
 3.  **데이터 품질 평가**: 강화학습 모델이 유해한 행동을 하지 않도록 정책의 안전성을 평가합니다.
-    - 👉 **가이드**: [01_29. 데이터 마스킹 및 합성 데이터](../../01_Data_Preprocessing/01_29_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%A7%88%EC%8A%A4%ED%82%B9_%EB%B0%8F_%ED%95%A9%EC%84%B1_%EB%8D%B0%EC%9D%B4%ED%84%B0.md)
+    - 👉 **가이드**: [01_29. 데이터 마스킹 및 합성 데이터](../../01_Data_Preprocessing/03_Natural_Language_Processing/01_29_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%A7%88%EC%8A%A4%ED%82%B9_%EB%B0%8F_%ED%95%A9%EC%84%B1_%EB%8D%B0%EC%9D%B4%ED%84%B0.md)
 
 ---
 

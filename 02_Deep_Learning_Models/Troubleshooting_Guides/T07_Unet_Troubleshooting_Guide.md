@@ -50,11 +50,11 @@ U-Net은 픽셀 단위의 정밀도가 생명이므로, 정답지와의 '동기�
 
 ### 🔗 관련 전처리 라이브러리 (Pre-Treat Links)
 1.  **의료 영상 특화 처리**: DICOM 파일의 물리적 값을 AI학습용 수치로 변환합니다.
-    - 👉 **가이드**: [V2_01. DICOM 전처리 및 HU 스케일링](../../01_Data_Preprocessing/V2_01_DICOM_%EC%A0%84%EC%B2%98%EB%A6%AC_%EB%B0%8F_HU_%EC%8A%A4%EC%BC%80%EC%9D%BC%EB%A7%81.md)
+    - 👉 **가이드**: [V2_01. DICOM 전처리 및 HU 스케일링](../../01_Data_Preprocessing/04_Medical_Bio/V2_01_DICOM_%EC%A0%84%EC%B2%98%EB%A6%AC_%EB%B0%8F_HU_%EC%8A%A4%EC%BC%80%EC%9D%BC%EB%A7%81.md)
 2.  **영상 정합 및 보간**: 서로 다른 각도의 영상을 겹치거나 비어있는 픽셀을 채웁니다.
     - 👉 **가이드**: [V2_02. 의료 영상 레지스트레이션 및 보간](../../01_Data_Preprocessing/V2_02_%EC%9D%98%EB%A3%8C_%EC%98%81%EC%83%81_%EB%A0%88%EC%A7%80%EC%8A%A4%ED%84%B0%EB%A0%88%EC%9D%B4%EC%85%98_%EB%B0%8F_%EB%B3%B4%EA%B0%84.md)
 3.  **데이터 품질 및 마스킹**: 개인정보 보호를 위해 의료 데이터를 비식별화하는 법을 익히십시오.
-    - 👉 **가이드**: [V2_05. 의료 텍스트 및 영상 마스킹](../../01_Data_Preprocessing/V2_05_%EC%9D%98%EB%A3%8C_%ED%85%8D%EC%8A%A4%ED%8A%B8_%EB%A7%88%EC%8A%A4%ED%82%B9.md)
+    - 👉 **가이드**: [V2_05. 의료 텍스트 및 영상 마스킹](../../01_Data_Preprocessing/04_Medical_Bio/V2_05_%EC%9D%98%EB%A3%8C_%ED%85%8D%EC%8A%A4%ED%8A%B8_%EB%A7%88%EC%8A%A4%ED%82%B9.md)
 
 ---
 

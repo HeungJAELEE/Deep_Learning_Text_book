@@ -54,7 +54,7 @@ GAN은 목적에 따라 다양한 파생 모델로 진화했습니다.
 1.  **Diffusion/GAN 기반 가상 데이터 합성**: 실제 불량 데이터가 부족할 때 GAN으로 데이터를 보강하는 기법입니다.
     - 👉 **관련 가이드**: [01_21. Diffusion 모델을 활용한 가상 불량 이미지 합성](../../01_Data_Preprocessing/01_21_Diffusion_%EB%AA%A8%EB%8D%B8%EC%9D%84_%ED%99%9C%EC%9A%A9%ED%95%9C_%EA%B0%80%EC%83%81_%EB%B6%88%EB%9F%89_%EC%9D%B4%EB%AF%B8%EC%A7%80_%ED%95%A9%EC%84%B1.md)
 2.  **데이터 마스킹 및 합성 데이터**: 개인정보 보호를 위해 실제 데이터 대신 가상 데이터를 생성하여 분석에 활용합니다.
-    - 👉 **관련 가이드**: [01_29. 데이터 마스킹 및 합성 데이터](../../01_Data_Preprocessing/01_29_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%A7%88%EC%8A%A4%ED%82%B9_%EB%B0%8F_%ED%95%A9%EC%84%B1_%EB%8D%B0%EC%9D%B4%ED%84%B0.md)
+    - 👉 **관련 가이드**: [01_29. 데이터 마스킹 및 합성 데이터](../../01_Data_Preprocessing/03_Natural_Language_Processing/01_29_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%A7%88%EC%8A%A4%ED%82%B9_%EB%B0%8F_%ED%95%A9%EC%84%B1_%EB%8D%B0%EC%9D%B4%ED%84%B0.md)
 3.  **트러블 슈팅 가이드**: 모드 붕괴(Mode Collapse) 및 학습 불균형 해결.
     - 👉 **관련 가이드**: [T11. GAN 트러블 슈팅 가이드](../Troubleshooting_Guides/T11_GAN_Troubleshooting_Guide.md)
 

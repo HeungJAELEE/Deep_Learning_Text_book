@@ -54,7 +54,7 @@
 2.  **경량화 및 가속화**: 훈련된 모델을 현장 기기에 배포할 때 필수적인 단계입니다.
     - 👉 **가이드**: [03_03. ONNX 및 TensorRT를 통한 가속화](../../01_Data_Preprocessing/03_03_ONNX_TensorRT%EB%A5%BC_%ED%99%9C%EC%9A%A9%ED%95%9C_%EC%B0%94%EB%A1%A0_%EA%B0%80%EC%86%8D%ED%99%94_%EB%B0%8F_%EC%96%91%EC%9E%90%ED%99%94.md)
 3.  **메모리 최적화**: 훈련 과정에서 GPU 메모리를 아껴 더 큰 배치를 쓸 수 있게 해줍니다.
-    - 👉 **가이드**: [03_02. Mixed Precision 학습 가속화](../../01_Data_Preprocessing/03_02_Mixed_Precision_%ED%95%99%EC%8A%B5_%EA%B0%80%EC%86%8D%ED%99%94_%EB%B0%8F_%EB%A9%94%EB%AA%A8%EB%A6%AC_%EC%A0%88%EC%95%BD.md)
+    - 👉 **가이드**: [03_02. Mixed Precision 학습 가속화](../../01_Data_Preprocessing/06_Engineering_MLOps/03_02_Mixed_Precision_%ED%95%99%EC%8A%B5_%EA%B0%80%EC%86%8D%ED%99%94_%EB%B0%8F_%EB%A9%94%EB%AA%A8%EB%A6%AC_%EC%A0%88%EC%95%BD.md)
 
 ---
 

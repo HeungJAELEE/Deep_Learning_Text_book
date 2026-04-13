@@ -1,79 +1,74 @@
-# 🚀 Deep Learning Bible: From Data to System Architecture (v1.0)
+# 📖 The Deep Learning Bible: A-to-Z Encyclopedia
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-red.svg)](https://pytorch.org/)
-[![ONNX](https://img.shields.io/badge/ONNX-Standard-orange.svg)](https://onnx.ai/)
-[![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-HuggingFace-yellow.svg)](https://huggingface.co/)
-
-> **"Theory is good, but Production is everything."**
+> **"지식을 넘어, 실전에서 동작하는 지능을 설계합니다."**
 > 
-> 이 저장소는 단순한 코드 모음이 아닌, 데이터 전처리(Data Engineering)부터 최신 SOTA 모델 개발(Modeling), 엄격한 검증(Evaluation), 그리고 유지보수가 가능한 시스템 설계(Architecture)까지 아우르는 **딥러닝 실무 A-to-Z 백과사전**입니다.
+> 본 저장소는 단순한 코드 모음을 넘어, 데이터 전처리(Engineering), 최신 SOTA 모델링(Modeling), 엄격한 품질 검증(Evaluation), 그리고 유지보수가 가능한 시스템 설계(Architecture)까지 집대성한 **딥러닝 실무 대백과사전**입니다.
 
 ---
 
-## 🗺️ Repository Roadmap (프로젝트 로드맵)
+## 🗺️ Learning Path & Roadmap
+
+이 로드맵은 데이터가 지능형 시스템으로 진화하는 전 과정을 보여줍니다.
 
 ```mermaid
-graph TD
-    A[01. Data Preprocessing] --> B[02. Deep Learning Models]
-    B --> C[03. Model Evaluation]
-    C --> D[04. System Architecture]
-    D --> E[05. Integrated Projects]
+graph LR
+    A["<b>01. Data Engineering</b><br/>Preprocessing & MLOps"] --> B["<b>02. DL Architectures</b><br/>16 SOTA Models"]
+    B --> C["<b>03. Quality Metrics</b><br/>Evaluation Standards"]
+    C --> D["<b>04. System Design</b><br/>Modular & Blueprint"]
+    D --> E["<b>05. Success Cases</b><br/>Integrated Projects"]
+    E --> F["<b>06. Career Navigator</b><br/>Job Guide"]
+    F --> G["<b>07. Industry Deep Dive</b><br/>Detailed Case Studies"]
     
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style B fill:#bbf,stroke:#333,stroke-width:2px
-    style C fill:#bfb,stroke:#333,stroke-width:2px
-    style D fill:#fbb,stroke:#333,stroke-width:2px
-    style E fill:#f96,stroke:#333,stroke-width:4px
+    style A fill:#f9f9f9,stroke:#333,stroke-width:2px
+    style B fill:#f9f9f9,stroke:#333,stroke-width:2px
+    style C fill:#f9f9f9,stroke:#333,stroke-width:2px
+    style D fill:#f9f9f9,stroke:#333,stroke-width:2px
+    style E fill:#f9f9f9,stroke:#333,stroke-width:2px
+    style F fill:#f9f9f9,stroke:#333,stroke-width:2px
+    style G fill:#fff9c4,stroke:#fbc02d,stroke-width:4px
 ```
 
 ---
 
-## 📂 Directory Structures & Core Contents
+## 📂 Core Domains (Key Components)
 
-### [01. Data Preprocessing (전처리)](./01_Data_Preprocessing/00_ENCYCLOPEDIA_HOME.md)
-*실무 데이터 분석의 80%를 차지하는 데이터 정제 및 엔지니어링 전략.*
-- **Techniques**: Scaling, Normalization, SMOTE, PCA, Augmentation.
-- **Domain Specific**: DICOM(Medical), CCTV/Blackbox(Vision), Log Data.
-- **Roadmap**: [Professional Data Engineering Roadmap](./01_Data_Preprocessing/00_SCENARIO_실무_데이터_분석_로드맵.md)
+### 🧪 [01. Data Preprocessing (전처리)](./01_Data_Preprocessing/00_ENCYCLOPEDIA_HOME.md)
+*데이터를 지능으로 바꾸는 정제 및 엔지니어링 전략.*
+- **핵심**: Scaling, SMOTE, PCA, Augmentation, DICOM Medical Imaging.
 
-### [02. Deep Learning Models (모델링)](./02_Deep_Learning_Models/Deep_Learning_Models_Overview.md)
-*현대 AI를 지탱하는 16가지 핵심 모델 아키텍처 Deep Dive.*
-- **Vision**: CNN, ResNet, YOLO (v1~v11), U-Net, EfficientNet.
-- **NLP/LLM**: Transformer, BERT, GPT-Family, CLIP.
-- **Generative**: GAN, Diffusion Models.
-- **Guides**: [ONNX Deployment](./02_Deep_Learning_Models/Guides/H04_ONNX_Interoperability_Guide.md), [Backbone Loading](./02_Deep_Learning_Models/Guides/H02_Backbone_Model_Loading_Guide.md).
+### 🧠 [02. Deep Learning Models (모델링)](./02_Deep_Learning_Models/Deep_Learning_Models_Overview.md)
+*현대 AI를 지탱하는 16가지 핵심 아키텍처 Deep Dive.*
+- **핵심**: Vision (YOLO, ResNet), NLP (Transformer, BERT, LLM), Generative (GAN, Diffusion).
 
-### [03. Model Evaluation (평가)](./03_Model_Evaluation/00_Deep_Learning_Evaluation_Standard.md)
+### 📊 [03. Model Evaluation (평가)](./03_Model_Evaluation/00_Deep_Learning_Evaluation_Standard.md)
 *정확도를 넘어 신뢰성을 검증하는 업계 표준 평가 프로세스.*
-- **Metrics**: mAP, IoU, BLEU, ROUGE, FID, IS.
-- **System**: Inference Speed(Latency/FPS), Resource Efficiency.
-- **Standards**: [AI International Standards (v2.0)](./03_Model_Evaluation/07_AI_International_Standards_and_Regulations.md).
+- **핵심**: mAP, IoU, FID, IS, AI International Regulations.
 
-### [04. System Architecture (구조설계)](./04_System_Architecture/00_A_to_Z_Pipeline.md)
-*코드의 가독성과 확장성을 보장하는 모듈러 시스템 설계 가이드.*
-- **Design Patterns**: Modular Coding, Factory Pattern, Trainer Abstraction.
-- **Blueprints**: [PyTorch Project Blueprint](./04_System_Architecture/02_PyTorch_Blueprint.md).
-- **Case Studies**: [Production-level Defect Detection](./04_System_Architecture/Case_Study/01_INTEL_Project_Map.md).
+### 🏛️ [04. System Architecture (구조설계)](./04_System_Architecture/00_A_to_Z_Pipeline.md)
+*실제 양산 코드로 이어지는 모듈화 및 아키텍처 설계.*
+- **핵심**: Factory Pattern, Modular Coding, PyTorch Standard Blueprint.
 
-### [05. Integrated Projects (실무 프로젝트)](./05_Integrated_Projects/)
-*위 모든 기술이 집약된 실제 End-to-End 솔루션 예제.*
-- **Intel AI Project**: 전처리부터 배포까지의 실제 비즈니스 유즈케이스.
+### 🚀 [05. Integrated Projects (실전 사례)](./05_Integrated_Projects/00_Project_Overview.md)
+*위 모든 기술이 집대성된 실제 End-to-End 솔루션 예제.*
+- **사례**: [Intel AI Defect Detection Project](./05_Integrated_Projects/00_Project_Overview.md).
 
----
+### 💼 [06. Job Guide (직무 가이드)](./Job_guide/J01_RD_Researcher.md)
+*15개 산업 직군별 AI 도입 및 실무 활용 전략.*
+- **직군**: R&D, QC, Plant Control, Strategic Planning, MLOps.
 
-## 🚀 How to use this Bible?
-
-1.  **초보자 (Beginner)**: [04. Architecture/00_왕왕초보_가이드](./04_System_Architecture/00_👑_왕왕초보_가이드.md)부터 시작하세요.
-2.  **중급자 (Developer)**: [02. Modeling/Overview](./02_Deep_Learning_Models/Deep_Learning_Models_Overview.md)에서 아키텍처를 하나씩 정복하세요.
-3.  **전문가 (Expert)**: [03. Evaluation](./03_Model_Evaluation/06_Model_Acceptance_Inspection_Checksheet.md)과 [05. Projects](./05_Integrated_Projects/)에서 실무 인사이트를 얻으세요.
+### 📚 [07. Industry Deep Dive (심화 사례)](./07_Case_Studies/README.md)
+*초보자도 이해하기 쉬운 산업별 AI 실전 딥다이브 사례집.*
+- **내용**: GNoME (신소재), PINNs (물리 예측), Swarm Robotics (물류) 등 상세 분석.
 
 ---
 
-## 📄 License & Contact
-- **Author**: Antigravity (Powered by Google DeepMind Team)
-- **Status**: Stable Release (v1.0)
-- **Contact**: User's Git Account
+## ⚡ Quick Start Tips
+
+- **입문자라면?** 👉 [01. 전처리 백과사전](./01_Data_Preprocessing/00_ENCYCLOPEDIA_HOME.md) Volume 0부터 시작하세요.
+- **실전 아키텍처가 궁금하다면?** 👉 [16대 모델 테이블](./02_Deep_Learning_Models/Deep_Learning_Models_Overview.md)을 확인하세요.
+- **배포가 막막하다면?** 👉 [시스템 아키텍처](./04_System_Architecture/00_A_to_Z_Pipeline.md) 파이프라인을 참조하세요.
 
 ---
-*Last Updated: 2026-04-09*
+
+<p align="right"><i>Last Updated: 2026.04.13 | Restoration Edition</i></p>
+

@@ -54,7 +54,7 @@ CLIP 이후 멀티모달 기술은 기하급수적으로 발전했습니다.
 1.  **이미지-텍스트 정렬 데이터 준비**: 멀티모달 학습의 핵심은 데이터 쌍의 정밀한 정렬입니다.
     - 👉 **관련 가이드**: [V1_01. 시맨틱 세그멘테이션 데이터 준비](../../01_Data_Preprocessing/V1_01_%EC%8B%9C%EB%A7%A8%ED%8B%B1_%EC%84%B8%EA%B7%B8%EB%A9%98%ED%85%8C%EC%9D%B4%EC%85%98_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A0%84%EC%B2%98%EB%A6%AC.md) (데이터 쌍 처리 참고)
 2.  **고급 텍스트 토크나이징**: 텍스트 인코더에 들어갈 문장을 정제하는 필수 과정입니다.
-    - 👉 **관련 가이드**: [02_01. 고급 텍스트 전처리 토크나이징](../../01_Data_Preprocessing/02_01_%EA%B3%A0%EA%B8%89_%ED%85%8D%EC%8A%A4%ED%8A%B8_%EC%A0%84%EC%B2%98%EB%A6%AC_%ED%86%A0%ED%81%AC%EB%82%98%EC%9D%B4%EC%A7%95.md)
+    - 👉 **관련 가이드**: [02_01. 고급 텍스트 전처리 토크나이징](../../01_Data_Preprocessing/03_Natural_Language_Processing/02_01_%EA%B3%A0%EA%B8%89_%ED%85%8D%EC%8A%A4%ED%8A%B8_%EC%A0%84%EC%B2%98%EB%A6%AC_%ED%86%A0%ED%81%AC%EB%82%98%EC%9D%B4%EC%A7%95.md)
 3.  **트러블 슈팅 가이드**: 멀티모달 정렬 학습 시의 차원 불일치 및 대용량 배치 최적화.
     - 👉 **관련 가이드**: [T15. CLIP 멀티모달 트러블 슈팅 가이드](../Troubleshooting_Guides/T15_Multimodal_CLIP_Troubleshooting_Guide.md)
 

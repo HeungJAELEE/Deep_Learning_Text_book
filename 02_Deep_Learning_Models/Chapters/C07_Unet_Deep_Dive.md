@@ -52,7 +52,7 @@ U-Net의 성공 이후, 다양한 도메인에 맞춰 변형 모델들이 쏟아
 ## 🔗 필수 전처리 및 사전 연계 (Pre-Treat Links)
 
 1.  **의료 영상 특수 처리(DICOM)**: CT/MRI 데이터를 모델이 읽을 수 있는 형태로 바꾸고 밝기(HU)를 정규화해야 합니다.
-    - 👉 **관련 가이드**: [V2_01. DICOM 전처리 및 HU 스케일링](../../01_Data_Preprocessing/V2_01_DICOM_%EC%A0%84%EC%B2%98%EB%A6%AC_%EB%B0%8F_HU_%EC%8A%A4%EC%BC%80%EC%9D%BC%EB%A7%81.md)
+    - 👉 **관련 가이드**: [V2_01. DICOM 전처리 및 HU 스케일링](../../01_Data_Preprocessing/04_Medical_Bio/V2_01_DICOM_%EC%A0%84%EC%B2%98%EB%A6%AC_%EB%B0%8F_HU_%EC%8A%A4%EC%BC%80%EC%9D%BC%EB%A7%81.md)
 2.  **데이터 증강 (Elastic Deformation)**: U-Net의 원문에서 강조된 기법으로, 이미지를 고무판처럼 늘렸다 줄이는 증강을 통해 적은 데이터로도 높은 성능을 낼 수 있습니다.
     - 👉 **관련 가이드**: [V1_01. 시맨틱 세그멘테이션 데이터 준비](../../01_Data_Preprocessing/V1_01_%EC%8B%9C%EB%A7%A8%ED%8B%B1_%EC%84%B8%EA%B7%B8%EB%A9%98%ED%85%8C%EC%9D%B4%EC%85%98_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A0%84%EC%B2%98%EB%A6%AC.md)
 

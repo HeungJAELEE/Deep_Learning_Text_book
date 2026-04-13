@@ -53,9 +53,9 @@
 1.  **가상 데이터 합성 활용**: 실제 데이터가 부족할 때 디퓨전으로 불량 데이터를 생성하는 법을 배웁니다.
     - 👉 **가이드**: [01_21. Diffusion을 활용한 가상 불량 이미지 합성](../../01_Data_Preprocessing/01_21_Diffusion_%EB%AA%A8%EB%8D%B8%EC%9D%84_%ED%99%9C%EC%9A%A9%ED%95%9C_%EA%B0%80%EC%83%81_%EB%B6%88%EB%9F%89_%EC%9D%B4%EB%AF%B8%EC%A7%80_%ED%95%A9%EC%84%B1.md)
 2.  **데이터 마스킹 및 합성**: 생성된 데이터를 실제 분석에 활용하기 위한 데이터 정리 기법입니다.
-    - 👉 **가이드**: [01_29. 데이터 마스킹 및 합성 데이터](../../01_Data_Preprocessing/01_29_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%A7%88%EC%8A%A4%ED%82%B9_%EB%B0%8F_%ED%95%A9%EC%84%B1_%EB%8D%B0%EC%9D%B4%ED%84%B0.md)
+    - 👉 **가이드**: [01_29. 데이터 마스킹 및 합성 데이터](../../01_Data_Preprocessing/03_Natural_Language_Processing/01_29_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%A7%88%EC%8A%A4%ED%82%B9_%EB%B0%8F_%ED%95%A9%EC%84%B1_%EB%8D%B0%EC%9D%B4%ED%84%B0.md)
 3.  **복제 및 증강**: 소량의 고품질 데이터로부터 대량의 학습 세트를 구축할 때 유용합니다.
-    - 👉 **가이드**: [V6_03. 대조 학습 샘플링 및 증강](../../01_Data_Preprocessing/V6_03_%EB%8C%80%EC%A1%B0_%ED%95%99%EC%8A%B5_%EC%83%98%ED%94%8C%EB%A7%81.md)
+    - 👉 **가이드**: [V6_03. 대조 학습 샘플링 및 증강](../../01_Data_Preprocessing/03_Natural_Language_Processing/V6_03_%EB%8C%80%EC%A1%B0_%ED%95%99%EC%8A%B5_%EC%83%98%ED%94%8C%EB%A7%81.md)
 
 ---
 

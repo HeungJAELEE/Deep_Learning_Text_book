@@ -55,9 +55,9 @@ GNN의 핵심은 '메시지 패싱(Message Passing)'입니다.
 ## 🔗 필수 전처리 및 사전 연계 (Pre-Treat Links)
 
 1.  **그래프 데이터 구성 (Adjacency List)**: 데이터베이스의 관계형 데이터를 그래프 형태로 변환하는 전용 전처리가 필요합니다.
-    - 👉 **관련 가이드**: [01_29. 데이터 마스킹 및 합성 데이터](../../01_Data_Preprocessing/01_29_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%A7%88%EC%8A%A4%ED%82%B9_%EB%B0%8F_%ED%95%A9%EC%84%B1_%EB%8D%B0%EC%9D%B4%ED%84%B0.md) (데이터 관계 정의 참고)
+    - 👉 **관련 가이드**: [01_29. 데이터 마스킹 및 합성 데이터](../../01_Data_Preprocessing/03_Natural_Language_Processing/01_29_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%A7%88%EC%8A%A4%ED%82%B9_%EB%B0%8F_%ED%95%A9%EC%84%B1_%EB%8D%B0%EC%9D%B4%ED%84%B0.md) (데이터 관계 정의 참고)
 2.  **노드 임베딩 및 차원 축소**: 수만 개의 노드 정보를 효율적으로 다루기 위한 임베딩 레이어 설계가 중요합니다.
-    - 👉 **관련 가이드**: [01_04. PCA를 활용한 차원 축소](../../01_Data_Preprocessing/01_04_PCA%EB%A5%BC_%ED%99%9C%EC%9A%A9%ED%95%9C_%EC%B0%A8%EC%9B%90_%EC%B6%95%EC%86%8C.md)
+    - 👉 **관련 가이드**: [01_04. PCA를 활용한 차원 축소](../../01_Data_Preprocessing/05_Scientific_Specialized/01_04_PCA%EB%A5%BC_%ED%99%9C%EC%9A%A9%ED%95%9C_%EC%B0%A8%EC%9B%90_%EC%B6%95%EC%86%8C.md)
 3.  **트러블 슈팅 가이드**: 그래프 오버슈팅(Over-smoothing) 및 인접 행렬 메모리 부족 해결.
     - 👉 **관련 가이드**: [T13. GNN 트러블 슈팅 가이드](../Troubleshooting_Guides/T13_GNN_Troubleshooting_Guide.md)
 

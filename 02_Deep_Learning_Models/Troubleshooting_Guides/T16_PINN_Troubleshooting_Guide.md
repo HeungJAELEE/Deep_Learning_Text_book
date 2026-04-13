@@ -53,7 +53,7 @@ PINN은 현실의 '물리량'을 다루므로 센서 데이터 정제와 좌표�
 1.  **센서 데이터 캘리브레이션**: 현실 세계의 센서 좌표를 모델의 논리 좌표로 변환합니다.
     - 👉 **가이드**: [V8_04. 센서 및 LiDAR 좌표 변환](../../01_Data_Preprocessing/V8_04_%EC%84%BC%EC%84%9C_%EB%B0%8F_LiDAR_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%BA%94%EB%A6%AC%EB%B8%8C%EB%A0%88%EC%9D%B4%EC%85%98_%EB%B0%8F_%EC%A2%8C%ED%91%9C_%EB%B3%80%ED%99%98.md)
 2.  **데이터 품질 평가**: 물리 법칙을 위배하는 이상치(Outlier)를 사전에 제거합니다.
-    - 👉 **가이드**: [01_29. 데이터 마스킹 및 합성 데이터](../../01_Data_Preprocessing/01_29_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%A7%88%EC%8A%A4%ED%82%B9_%EB%B0%8F_%ED%95%A9%EC%84%B1_%EB%8D%B0%EC%9D%B4%ED%84%B0.md)
+    - 👉 **가이드**: [01_29. 데이터 마스킹 및 합성 데이터](../../01_Data_Preprocessing/03_Natural_Language_Processing/01_29_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%A7%88%EC%8A%A4%ED%82%B9_%EB%B0%8F_%ED%95%A9%EC%84%B1_%EB%8D%B0%EC%9D%B4%ED%84%B0.md)
 3.  **고급 정규화**: 물리 스케일이 서로 다른 변수들을 신경망이 처리하기 좋게 표준화합니다.
     - 👉 **가이드**: [V7_01. 모델별 특화 정규화 기법](../../01_Data_Preprocessing/V7_01_%EB%AA%A8%EB%8D%B8%EB%B3%84_%ED%8A%B9%ED%99%94_%EC%A0%95%EA%B7%9C%ED%99%94_%EA%B8%B0%EB%B2%95.md)
 

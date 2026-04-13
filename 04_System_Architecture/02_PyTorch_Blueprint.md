@@ -1,75 +1,100 @@
-# 🏛️ 파이토치 코드 청사진 (PyTorch Blueprint)
+# 🏛️ 파이토치 코드 청사진 (PyTorch Blueprint v3.0)
 
-> [!IMPORTANT]
-> 인공지능 코드는 위에서 아래로 흐르는 단순한 스크립트가 아니라, **'선언부'**와 **'실행부'**가 나뉘어 있습니다. 이 구조만 익숙해지면 다른 사람의 복잡한 코드도 단번에 읽힙니다.
+<p align="center">
+  <img src="https://img.shields.io/badge/Architecture-Standard_Blueprint-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Design-Modular-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scale-Production_Ready-orange?style=for-the-badge" />
+</p>
 
----
-
-## 🏗️ 전체 구조도 (Layout)
-
-보통 하나의 딥러닝 소스 파일(.py)은 아래와 같은 4개의 주요 블록으로 구성됩니다.
-
-### 1. 전역 설정 (Config & Imports)
-- **내용**: 라이브러리 임포트, 하이퍼파라미터(Batch Size, Learning Rate) 설정.
-- **팁**: 나중에 실험을 여러 번 할 때 이 부분만 바꿔가며 돌립니다.
-
-### 2. 모델 정의부 (Class Definition)
-- **내용**: 인공지능의 '뇌 구조'를 설계합니다. (`nn.Module` 상속)
-- **핵심 함수**:
-    - `__init__`: 쓸 부품(Liner, Conv, ReLU 등)을 바구니에 담아둠.
-    - `forward`: 입력 데이터가 부품들을 어떤 순서로 통과할지 결정.
-
-### 3. 데이터 및 기기 설정 (Setup)
-- **내용**: CPU/GPU 중 어디를 쓸지 정하고, 데이터를 덩어리(Batch)로 가져올 도구를 만듭니다.
-- **도구**: `device`, `Dataset`, `DataLoader`
-
-### 4. 학습 루프 (The Train Loop)
-- **내용**: [00번 문서]에서 배운 실전 반복문이 들어가는 곳입니다.
-- **핵심**: `loss.backward()` (채점 및 오답노트) -> `optimizer.step()` (공부)
+> **"좋은 코드는 읽기 쉬운 코드이고, 위대한 코드는 고치기 쉬운 코드입니다."**
+> 
+> 딥러닝 프로젝트는 단순한 스크립트를 넘어, 기능별로 독립된 모듈들이 조화를 이루는 시스템 아키텍처를 지향해야 합니다. 본 청사진은 실무에서 가장 선호하는 **'선언과 실행의 분리'** 구조를 표준화합니다.
 
 ---
 
-## 🗺️ 코드 맵 (Code Mapping)
+## 🏗️ 시스템 레이아웃 (The Modular Architecture)
 
-5단계 파티프라인이 실제 코드에서는 어떻게 배치되는지 대조해 보세요.
-
-| 단계 | 실제 코드 키워드 | 위치 (Block) |
-|:---:|:---|:---|
-| **1. 데이터** | `DataLoader`, `ToTensor()` | **3. Setup** |
-| **2. 모델** | `def forward(self, x):` | **2. Class Definition** |
-| **3. 손실/옵티마** | `nn.CrossEntropyLoss()`, `Adam()` | **4. Train Loop** (입구) |
-| **4. 학습** | `for batch in dataloader:` | **4. Train Loop** (내부) |
-| **5. 평가** | `with torch.no_grad():` | **4. Train Loop** (출구) |
-
----
-
-## 🎨 시각적 구조 (Mermaid Flow)
+대규모 프로젝트(예: [Intel Case Study](../05_Integrated_Projects/00_Project_Overview.md))에서는 하나의 파일에 모든 것을 넣지 않고 아래와 같이 책임을 나눕니다.
 
 ```mermaid
 graph TD
-    subgraph "Class Definition"
-    M[Model Class]
-    end
+    Main[<b>main.py</b><br/>Entry Point] --> Config[<b>config.py</b><br/>Global Settings]
+    Main --> Data[<b>src/Datasets.py</b><br/>Data Loading]
+    Main --> Arch[<b>src/Models.py</b><br/>Architecture]
+    Main --> Engine[<b>src/Train.py</b><br/>Train & Eval Loop]
     
-    subgraph "Main Script"
-    A[Data Prep] --> B[Instance Model]
-    B --> C[Loop: Start Epoch]
-    C --> D[Loop: Start Batch]
-    D --> E[Forward / Prediction]
-    E --> F[Loss Calculation]
-    F --> G[Backprop / Optimize]
-    G --> D
-    D -- End Batch --> C
-    C -- End Epoch --> H[Result / Save Model]
+    style Main fill:#f9f,stroke:#333,stroke-width:2px,color:#000
+    style Config fill:#eee,stroke:#333,stroke-width:1px,color:#333
+    style Data fill:#bbf,stroke:#333,stroke-width:1px,color:#000
+    style Arch fill:#bfb,stroke:#333,stroke-width:1px,color:#000
+    style Engine fill:#fbb,stroke:#333,stroke-width:1px,color:#000
+```
+
+---
+
+## 📂 4대 핵심 블록 (Core Components)
+
+### 1. 전역 설정 및 라이브러리 (Foundations)
+- **역할**: `torch`, `numpy` 등 필수 도구 로드 및 하이퍼파라미터 정의.
+- **핵심**: 실험의 재현성(Reproducibility)을 위한 `seed` 고정.
+
+### 2. 모델 아키텍처 클래스 (Blueprint)
+- **역할**: `nn.Module`을 상속받아 신경망의 형상을 정의.
+- **`__init__`**: 연산에 필요한 레이어(Layer)들을 부품으로 선언.
+- **`forward`**: 데이터가 부품 사이를 흐르는 경로를 설계.
+
+### 3. 데이터 파이프라인 (Supply Chain)
+- **역할**: 원천 데이터를 PyTorch가 이해할 수 있는 텐서(Tensor)로 변환하고 묶음(Batch) 전달.
+- **컴포넌트**: `Dataset`(변환 로직), `DataLoader`(멀티프로세싱 로딩).
+
+### 4. 실행 엔진 (The Engine)
+- **역할**: 모델을 학습시키거나 검증하는 반복문(Loop) 로직.
+- **프로세스**: Zero Grad ➜ Forward ➜ Loss Calc ➜ Backward ➜ Optimizer Step.
+
+---
+
+## 🗺️ 기술 매핑 및 실무 대응 (Role Mapping)
+
+| 실무 상황 | 어디를 고쳐야 하는가? | 핵심 키워드 |
+|:---:|:---|:---|
+| **정확도 향상** | **2. 모델 아키텍처** | `Layers`, `Attention`, `Backbone` |
+| **학습 안정화** | **1. 설정 / 4. 엔진** | `Optimizer`, `LR Scheduler`, `Init` |
+| **데이터 부족** | **3. 데이터 파이프라인** | `Augmentation`, `Synthetic Data` |
+| **추론 속도(FPS)** | **2. 모델 / 배포** | `Pruning`, `Quantization`, `ONNX` |
+
+---
+
+## 🎨 시각적 워크플로우 (Visual Workflow)
+
+```mermaid
+sequenceDiagram
+    participant D as DataPipeline
+    participant M as Model(Blueprint)
+    participant E as Engine(Trainer)
+    
+    rect rgb(240, 240, 240)
+    Note over D, E: SETUP PHASE
+    end
+    D->>E: Loader 입고
+    M->>E: 모델(GPU) 인스턴스화
+    
+    rect rgb(230, 250, 230)
+    Note over D, E: LOOP PHASE
+    end
+    loop 각 배치(Batch)마다
+        D->>M: Tensor 데이터 투입
+        M->>E: 예측값(Logits) 반환
+        E->>E: 오답 체크 (Loss)
+        E->>M: 지능 업데이트 (Backprop)
     end
 ```
 
-> [!TIP]
-> **"어디를 고쳐야 하는가?"**
-> - 인공지능을 더 똑똑하게 만들고 싶다 ➜ **2. Class Definition** (모델 구조) 변경
-> - 학습을 더 안정적으로 하고 싶다 ➜ **1. Config** (Learning Rate 등) 변경
-> - 학습 속도를 올리고 싶다 ➜ **1. Config** (Batch Size) 또는 **3. Setup** (GPU 설정) 변경
+---
+
+## 🚀 다음 단계 가이드
+1.  **[실전 템플릿 복사하기](./03_Starter_Template.py)**: 위 구조가 녹아있는 황금 템플릿 코드를 확인하세요.
+2.  **[트러블슈팅 가이드](./04_Troubleshooting.md)**: 설계가 꼬였을 때 해결하는 전문가의 노하우.
 
 ---
-- **[이전 장으로: 에폭과 배치의 개념](./01_Batch_Epoch_Iterator.md)**
-- **[다음 장으로: 복붙 가능한 황금 템플릿 코드](./03_Starter_Template.py)**
+- **[이전으로 돌아가기](./00_A_to_Z_Pipeline.md)**
+- **[메인 로드맵](../README.md)**
